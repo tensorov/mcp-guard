@@ -1,0 +1,5 @@
+{
+  "default": "deny",
+  "allow": ["read_*", "list_*", "search"],
+  "deny": ["delete_*", "shell_*"]
+}

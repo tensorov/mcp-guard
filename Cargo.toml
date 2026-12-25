@@ -1,0 +1,16 @@
+[package]
+name = "mcp-guard"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "A transparent stdio proxy for MCP servers with tool allow/deny policy and JSONL audit logging."
+repository = "https://github.com/tensorov/mcp-guard"
+readme = "README.md"
+
+[dependencies]
+serde_json = "1"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
